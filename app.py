@@ -6,14 +6,12 @@ if "user" not in st.session_state:
 
 st.title("Media Platform")
 
-
 def login_function():
     st.header("Login")
 
     with st.form("Login_Form"):
         email = st.text_input("Email")
         password = st.text_input("Password", type="password")
-
         btn = st.form_submit_button("Login")
 
         if btn:
